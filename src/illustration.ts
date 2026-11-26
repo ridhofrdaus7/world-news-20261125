@@ -335,8 +335,8 @@ function renderStoryCard(index: number, cardX: number, cardY: number): string {
     ${sceneSvg}
 
     <!-- Right Editorial Text Column -->
-    <text x="${cardX + 214}" y="${cardY + 60}" font-family="Georgia, 'Times New Roman', serif" font-size="18.8" font-weight="700" fill="#0F172A">${esc(hLine1)}</text>
-    <text x="${cardX + 214}" y="${cardY + 83}" font-family="Georgia, 'Times New Roman', serif" font-size="18.8" font-weight="700" fill="#0F172A">${esc(hLine2)}</text>
+    <text x="${cardX + 214}" y="${cardY + 59}" font-family="Georgia, 'Times New Roman', serif" font-size="17.4" font-weight="700" fill="#0F172A">${esc(hLine1)}</text>
+    <text x="${cardX + 214}" y="${cardY + 82}" font-family="Georgia, 'Times New Roman', serif" font-size="17.4" font-weight="700" fill="#0F172A">${esc(hLine2)}</text>
 
     <line x1="${cardX + 214}" y1="${cardY + 95}" x2="${cardX + 476}" y2="${cardY + 95}" stroke="#E2E8F0" stroke-width="1.5"/>
 
